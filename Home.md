@@ -95,7 +95,7 @@ As for observations in the optical requiem the telluric lines of the atmosphere 
 
 $I_{m}\ {=} \ k \ [ T_{cell} \ (\lambda) \ T_{atm} \ (\lambda) \ I_{stellar} \ (\lambda+\delta\lambda)] \ast IP $
 
-Hereby $T_{atm}$ represents the telluric models, which is a product of the model from all present molecules in the given wavelength range. In case of K-band in the NIR, water, methane and other molecules play an important role (Fig. 
+Hereby $T_{atm}$ represents the telluric models, which is a product of the model from all present molecules in the given wavelength range. In case of K-band in the NIR, water, methane and other molecules play an important role  
 
 $T_{atm} \ (\lambda) \ {=} \ T_{H_2O} \ (\lambda) \  T_{CH_4} \ (\lambda) \  T_{CO_2} \ (\lambda) \  T_{N_2O} \ (\lambda) $
 
