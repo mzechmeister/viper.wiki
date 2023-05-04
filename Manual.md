@@ -5,9 +5,12 @@
 
 ## Parameters for running viper
 
+The following parameters are used for the modelling process and have an influence on the final results.
+
 | Parameter | Description |
 |-----------|------------ |
-|tplname| Filename of template.<br />Value = input\_tpl.fits<br />If no template is chosen, the template will set to 1. |inst| Select instrument.<br />Type  = String; Default = TLS<br />Value = CES<br />Value = CRIRES (CRIRES+)<br />Value = KECK<br />Value = OES (Ondrejov)<br />Value = TLS<br />Value = UVES 
+|tplname| Filename of template.<br />Value = input\_tpl.fits<br />If no template is chosen, the template will set to 1. 
+|inst| Select instrument.<br />Type  = String; Default = TLS<br />Value = CES<br />Value = CRIRES (CRIRES+)<br />Value = KECK<br />Value = OES (Ondrejov)<br />Value = TLS<br />Value = UVES 
 |fts| Filename of Cell FTS.<br />e.g. Value = CRp\_SGC2\_FTStmpl-HR0p007-WN3000-5000\_Kband.dat
 |ip| IP model used for convolution.<br />Type = String; Default = g<br />Value = g (Gaussian)<br />Value = ag (asymmetric Gaussian)<br />Value = agr (asymmetric Gaussian with restricted skewness)<br />Value = sg (screwed Gaussian)<br />Value = mg (multi Gaussian) | 
 |chunks| Number of chunks within one order.<br />Type = Integer; Default = 1<br />e.g. Value = 2 
