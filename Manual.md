@@ -40,6 +40,9 @@ The following parameters are used for the modelling process and have an influenc
 
 ## Additional Plotting Parameters for viper
 
+Additional plotting options to study and analyse the quality of the data and reduction. All a switched off by
+default.
+
 | Parameter | Description |
 |-----------|------------ |
 |demo| Demo plots. <br /> Value = 1, then plot raw data <br /> Value = 2, then plot the IP (start guess) <br /> Value = 4, then plot the stellar template <br /> Value = 8, then plot a simple call to the forward model <br /> Value = 16, then plot a wrapper to fit the continuum <br /> Value = 32, then plot a wrapper to fit the wavelength solution <br /> Value = 64, then plot the fit using start parameters <br /> e.g. Value = 7, then plot first three options from above (1+2+4) 
