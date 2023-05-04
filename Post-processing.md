@@ -1,5 +1,24 @@
 # Post-processing of RV data
 
+If the user is beside of the RVs interested in a detailed study of the quality of the reduction, the plots of the modeled parameters can be helpful (Fig. ??). Here the user can chose between all parameters stored in the tmp_par.dat file. These parameters can be plotted vs BJD , the observations number n or the single orders . Depending on the selection, the  bservations number n or the single orders are color coded. If the user prefers the console over the GUI, the right plot of Fig. ?? can also be produced via:
+
+```
+1> python3 vpr.py tmp -plot par -parcolx BJD -parcoly norm2
+```
+
+Additionally, it it possible to plot the residuals of all observations and orders against each other (Fig. ??). To
+generate the plot as shown in Fig. ?? via console, type:
+
+```
+1> python3 vpr.py -res res -nset [‘seq -s, 0 27‘] -oset [8] -ressep 5000
+```
+
+with -ressep being the offset between the observations.
+Moving the mouse over the parameter names in the GUI shows the help text for the most important parameters
+and options.
+Please be aware, that the tmp_rvo.dat as well as the tmp_par.dat will be overwritten with any new
+reduction, if the -tag option is not used. Likewise, the res directory will be cleared and should be stored
+under another name if the user wants o save the residual values of the last reduction run.
 
 | <img src="https://user-images.githubusercontent.com/77435060/236143450-20ff9670-d6bf-4747-8b7a-bb1d81aead5e.png" width="400"> |
 |:--:| 
@@ -9,7 +28,7 @@
 
 # Study output parameter
 
-| <img src="https://user-images.githubusercontent.com/77435060/236148629-96a00380-de20-4805-abdb-7adc4a98aa6a.png" width="300">  <img src="https://user-images.githubusercontent.com/77435060/236148789-6bbce4b9-2f5a-4146-93f5-f4c505ad3c31.png" width="250"> |
+| <img src="https://user-images.githubusercontent.com/77435060/236148629-96a00380-de20-4805-abdb-7adc4a98aa6a.png" width="300">  <img src="https://user-images.githubusercontent.com/77435060/236148789-6bbce4b9-2f5a-4146-93f5-f4c505ad3c31.png" width="300"> |
 
 
 
