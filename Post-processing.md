@@ -1,9 +1,33 @@
 # Post-processing of RV data
 
+The viper package is comming along with the additional script vpr.py, which allows to study the output. It easily
+can be used like
+
+```
+python3 vpr.py tmp.rvo.dat -avg mean
+```
+
+together with additional options, described in detail in Sec. 7.2.3. The outputs of Fig. 6.7 were generated using the following comment:
+
+```
+python3 vpr.py GJ588_test_jana.rvo.dat -avg mean -cen -ocen
+```
+
+whereby the left plot appears first. By pressing enter in the console the right plot appears. If the user is interested in just one of the plot instead of both, the additional option -plot can be used. Typing -plot rv will result in the left plot, while -plot rvo will end up in the right plot.
+The option -ocen subtract a mean value from each individual orders. This is helpful in case of shifts between orders caused by the instrument or calibration errors. Due to this option the errors of the combined RVs will be reduced, as it is calculated using the standard deviation from all selected orders (Eq. 2). Additionaly, the option -cen centers the final RVs by subrating the mean value.
+
+vpr.py offers by now two weighting options called by the parameter -avg . The default is -avg wmean using a weighted mean based on the errors of the RVs of the single orders. This helps supressing the influence of problematic orders with large errors. The user should be aware that using wmean together with -ocen will change the calculated RVs. By using -avg mean the RVs from all orders are weighted equally and -ocen will have no influence on the final RVs, but just on the errors.
+
+For a faster and more intuitive study of the data, the package comes along with a GUI (GUI_vpr.py). When starting the GUI, Fig. ?? will appear to the user, showing all options to plot the RV data. After the corresponding file is selected, the user can chose which orders can be combined, if the RV values should be centered and which kind of weighting is wanted. The buttons Plot BJD-RV and Plot o-rv allow an easy switch between plotting options as already introduced in Fig. ??. The Save button will save the revised RV values in an additional file, by printing BJD, RV and e_RV for all observations.
+
+
 | <img src="https://user-images.githubusercontent.com/77435060/236143450-20ff9670-d6bf-4747-8b7a-bb1d81aead5e.png" width="400"> |
 |:--:| 
 | *GUI to use vpr.py for post-processing* |
 
+| <img src="https://user-images.githubusercontent.com/77435060/236153307-1e05c8c4-dcc5-4b14-8195-e2fb5ded74ba.png" width="300">  <img src="https://user-images.githubusercontent.com/77435060/236153338-ed2129c8-c0fb-4395-849e-680e283fee1e.png" width="300"> |
+|:--:| 
+| *Output from vpr.py. Left: Final RVs of all observations after subtracting the mean values from each individual order. Right: RVs of all orders for all observations (bottom) together with the RV rms for each order.* |
 
 
 # Study output parameter
@@ -30,7 +54,7 @@ Please be aware, that the tmp_rvo.dat as well as the tmp_par.dat will be overwri
 reduction, if the -tag option is not used. Likewise, the res directory will be cleared and should be stored
 under another name if the user wants to save the residual values of the last reduction run.
 
-| <img src="https://user-images.githubusercontent.com/77435060/236148629-96a00380-de20-4805-abdb-7adc4a98aa6a.png" width="300"> //// <img src="https://user-images.githubusercontent.com/77435060/236148789-6bbce4b9-2f5a-4146-93f5-f4c505ad3c31.png" width="300"> |
+| <img src="https://user-images.githubusercontent.com/77435060/236148629-96a00380-de20-4805-abdb-7adc4a98aa6a.png" width="300">  <img src="https://user-images.githubusercontent.com/77435060/236148789-6bbce4b9-2f5a-4146-93f5-f4c505ad3c31.png" width="300"> |
 |:--:| 
 | *Output from vpr.py. Left: Look of GUI showing parameter plotting options. Right: Parameter plot showing the norm0 parameter vs BJD with color plotted spectral orders.* |
 
