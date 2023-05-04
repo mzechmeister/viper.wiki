@@ -2,6 +2,7 @@
 
 
 <img src="https://user-images.githubusercontent.com/77435060/236143450-20ff9670-d6bf-4747-8b7a-bb1d81aead5e.png" width="400">
+*GUI to use vpr.py for post-processing*
 
 
 
