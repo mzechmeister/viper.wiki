@@ -32,13 +32,11 @@ under another name if the user wants o save the residual values of the last redu
 
 | <img src="https://user-images.githubusercontent.com/77435060/236148629-96a00380-de20-4805-abdb-7adc4a98aa6a.png" width="300">  <img src="https://user-images.githubusercontent.com/77435060/236148789-6bbce4b9-2f5a-4146-93f5-f4c505ad3c31.png" width="300"> |
 |:--:| 
-| *Output from vpr.py. Left: Look of GUI showing parameter plotting options. Right: Parameter plot showing
-the norm0 parameter vs BJD with color plotted spectral orders.* |
+| *Output from vpr.py. Left: Look of GUI showing parameter plotting options. Right: Parameter plot showing the norm0 parameter vs BJD with color plotted spectral orders.* |
 
 | <img src="https://user-images.githubusercontent.com/77435060/236149789-dcebb815-27fc-497e-aa30-4d4fa80d18ff.png" width="300"> <img src="https://user-images.githubusercontent.com/77435060/236149808-6df56966-2bf5-44e2-ac90-6cc305ee2d8c.png" width="300"> |
 |:--:| 
-| *Output from vpr.py. Left: Look of GUI showing residual plotting options. Right: Residual plot shhowing the
-residuals of all observations for a single order.* |
+| *Output from vpr.py. Left: Look of GUI showing residual plotting options. Right: Residual plot showing the residuals of all observations for a single order.* |
 
 
 # Parameter description of vpr.py
