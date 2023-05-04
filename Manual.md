@@ -1,4 +1,26 @@
+Viper runs via
+```
+python3 viper.py "<data files>" <template file> <parameters>
+```
+whereby the use of a template file is optional.
+
+
 # File description
+
+## Static Input Files
+
+All static input files are stored in the lib/ < instrument > directory. Depeneding on the selected instrument and
+reduction, the following files are needed:
+• FTS Cell Spectrum
+• Synthetic Telluric Spectra
+• blaze, wavesolution (just for CRIRES; possibly removed soon)
+The FTS Cell Spectrum varies for all instrument, depending on the wavelength range and present molecules in
+the cell. The telluric spectra are needed if the user wants to make use of the telluric forward modelling. The
+spectrum of each molecule is stored in a seperated file. Furthermore, the telluric spectra of the optical range and
+NIR wavelength range are stored seperately to ensure a faster read in of the corresponding files and therefore
+a faster data reduction. All telluric spectra, as delivered together with the viper source code, were generated
+using the Molecfit software.
+
 
 
 # Parameters
