@@ -11,9 +11,10 @@ whereby the use of a template file is optional.
 
 All static input files are stored in the lib/ < instrument > directory. Depeneding on the selected instrument and
 reduction, the following files are needed:
-• FTS Cell Spectrum
-• Synthetic Telluric Spectra
-• blaze, wavesolution (just for CRIRES; possibly removed soon)
+
+• FTS Cell Spectrum <br />
+• Synthetic Telluric Spectra <br />
+
 The FTS Cell Spectrum varies for all instrument, depending on the wavelength range and present molecules in
 the cell. The telluric spectra are needed if the user wants to make use of the telluric forward modelling. The
 spectrum of each molecule is stored in a seperated file. Furthermore, the telluric spectra of the optical range and
