@@ -1,5 +1,13 @@
 # Post-processing of RV data
 
+| <img src="https://user-images.githubusercontent.com/77435060/236143450-20ff9670-d6bf-4747-8b7a-bb1d81aead5e.png" width="400"> |
+|:--:| 
+| *GUI to use vpr.py for post-processing* |
+
+
+
+# Study output parameter
+
 If the user is beside of the RVs interested in a detailed study of the quality of the reduction, the plots of the modeled parameters can be helpful (Fig. ??). Here the user can chose between all parameters stored in the tmp_par.dat file. These parameters can be plotted vs BJD , the observations number n or the single orders . Depending on the selection, the  bservations number n or the single orders are color coded. If the user prefers the console over the GUI, the right plot of Fig. ?? can also be produced via:
 
 ```
@@ -14,23 +22,23 @@ generate the plot as shown in Fig. ?? via console, type:
 ```
 
 with -ressep being the offset between the observations.
+
 Moving the mouse over the parameter names in the GUI shows the help text for the most important parameters
 and options.
+
 Please be aware, that the tmp_rvo.dat as well as the tmp_par.dat will be overwritten with any new
 reduction, if the -tag option is not used. Likewise, the res directory will be cleared and should be stored
 under another name if the user wants o save the residual values of the last reduction run.
 
-| <img src="https://user-images.githubusercontent.com/77435060/236143450-20ff9670-d6bf-4747-8b7a-bb1d81aead5e.png" width="400"> |
-|:--:| 
-| *GUI to use vpr.py for post-processing* |
-
-
-
-# Study output parameter
-
 | <img src="https://user-images.githubusercontent.com/77435060/236148629-96a00380-de20-4805-abdb-7adc4a98aa6a.png" width="300">  <img src="https://user-images.githubusercontent.com/77435060/236148789-6bbce4b9-2f5a-4146-93f5-f4c505ad3c31.png" width="300"> |
+|:--:| 
+| *Output from vpr.py. Left: Look of GUI showing parameter plotting options. Right: Parameter plot showing
+the norm0 parameter vs BJD with color plotted spectral orders.* |
 
-
+| <img src="https://user-images.githubusercontent.com/77435060/236149789-dcebb815-27fc-497e-aa30-4d4fa80d18ff.png" width="300"> <img src="https://user-images.githubusercontent.com/77435060/236149808-6df56966-2bf5-44e2-ac90-6cc305ee2d8c.png" width="300"> |
+|:--:| 
+| *Output from vpr.py. Left: Look of GUI showing residual plotting options. Right: Residual plot shhowing the
+residuals of all observations for a single order.* |
 
 
 # Parameter description of vpr.py
