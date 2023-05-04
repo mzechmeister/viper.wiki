@@ -1,7 +1,7 @@
 # Post-processing of RV data
 
 
-![GUI_vpr](https://user-images.githubusercontent.com/77435060/236143450-20ff9670-d6bf-4747-8b7a-bb1d81aead5e.png | width=50)
+![GUI_vpr](https://user-images.githubusercontent.com/77435060/236143450-20ff9670-d6bf-4747-8b7a-bb1d81aead5e.png  =100x100)
 
 
 
