@@ -7,9 +7,12 @@
 
 
 
-
-
 # Study output parameter
+
+| <img src="https://user-images.githubusercontent.com/77435060/236148629-96a00380-de20-4805-abdb-7adc4a98aa6a.png" width="300">  <img src="https://user-images.githubusercontent.com/77435060/236148789-6bbce4b9-2f5a-4146-93f5-f4c505ad3c31.png" width="250"> |
+
+
+
 
 # Parameter description of vpr.py
 
