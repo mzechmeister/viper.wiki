@@ -89,7 +89,7 @@ The following parameters are used for the modelling process and have an influenc
 |fts| Filename of Cell FTS.<br />e.g. Value = CRp\_SGC2\_FTStmpl-HR0p007-WN3000-5000\_Kband.dat
 |ip| IP model used for convolution.<br />Type = String; Default = g<br />Value = g (Gaussian)<br />Value = ag (asymmetric Gaussian)<br />Value = agr (asymmetric Gaussian with restricted skewness)<br />Value = sg (screwed Gaussian)<br />Value = mg (multi Gaussian) | 
 |chunks| Number of chunks within one order.<br />Type = Integer; Default = 1<br />e.g. Value = 2 
-|createtpl| Creation of telluric-free stellar template.<br />Default = None<br />If chosen, telluric lines will be removed from selected observations and orders, before generating a combined template.
+|createtpl| Creation of telluric-free stellar template.<br />Default = None<br />If chosen, telluric lines will be removed from selected observations and orders, before generating a combined template. This option also can be used to remove cell lines from observations with cell, to generate a combined template.
 |deg\_norm| Polynomial degree for flux normalization.<br />Type = Integer; Default = 3<br />e.g. Value = 2 
 |deg\_norm\_rat| Rational polynomial degree of denominator for flux normalisation.<br />Type = Integer<br />e.g. Value = 2 
 |deg\_wave| Polynomial degree for wavelength scale.<br />Type = Integer; Default = 3<br />e.g. Value = 2 
@@ -98,6 +98,7 @@ The following parameters are used for the modelling process and have an influenc
 |iphs| Half size of the IP.<br />Type = Integer; Default = 50<br />e.g. Value = 70<br />Use an even number. Make sure your IP is width enough. 
 |iset| Borders of used pixel range.<br />Type = Integer<br />e.g. Value = 300 
 |kapsig| Kappa sigma clipping value to detect outliers.<br />Type = Float; Default = 0<br />e.g. Value = 3.5 4.5, then use 3.5 for first and 4.5 for second clipping<br />e.g. Value = 0 4.5, then no first clipping and 4.5 for second clipping<br />e.g. Value = 4.5 0, then no second clipping and 4.5 for first clipping<br />e.g. Value = 3.5, then use 3.5 for both 
+|kapsig_ctpl| Kappa sigma values for the clipping of outliers in template creation..<br />Type = Float; Default = 0.6<br />e.g. Value = 0.6, flag points from spectra which differ by 0.6 from mean spectrum. 
 |molec| Molecular specifies; all: Automatic selection of all present molecules.<br />Type = String; Default = all<br />e.g. Value = H2O, then use model of water tellurics<br />e.g. Value = H2O CH4, then use model of water and methan tellurics<br />e.g. Value = all, then use models of all molecules present<br />Use together with -telluric add. 
 |nset| Index for used spectrum files.<br />Type = Number of Integers; Default = 1 ?<br />e.g. if nset = :2, then use the first two files<br />e.g. if nset = 3:8, then uses file 3 to 8 
 |nocell| No use of cell FTS for the modelling.<br />Default = None 
@@ -123,6 +124,7 @@ default.
 |demo| Demo plots. <br /> Value = 1, then plot raw data <br /> Value = 2, then plot the IP (start guess) <br /> Value = 4, then plot the stellar template <br /> Value = 8, then plot a simple call to the forward model <br /> Value = 16, then plot a wrapper to fit the continuum <br /> Value = 32, then plot a wrapper to fit the wavelength solution <br /> Value = 64, then plot the fit using start parameters <br /> e.g. Value = 7, then plot first three options from above (1+2+4) 
 |infoprec| Prints and plots information about precision estimates for the star and the iodine. 
 |look| See final fit of chunk and pause. <br /> Type = Slice; Default = None <br /> e.g. Value = 7:10, then show plots for orders 7,8,9 <br /> e.g. Value = 8,12,13, then show plots for orders 8,12,13 <br /> If option is used without additional value, all orders are plotted. 
+|lookctpl| Show created template from several observations. <br /> Type = Slice; Default = None <br /> e.g. Value = 7:10, then show plots for orders 7,8,9 <br /> e.g. Value = 8,12,13, then show plots for orders 8,12,13 <br /> If option is used without additional value, all orders are plotted. 
 |lookfast| See final fit of chunk without pause. <br /> Type = Slice; Default = None <br /> e.g. Value = 7:10, then show plots for orders 7,8,9 <br /> e.g. Value = 8,12,13, then show plots for orders 8,12,13 <br /> If option is used without additional value, all orders are plotted. 
 |lookguess| Show initial model. <br /> e.g. Value = 7:10, then show plots for orders 7,8,9 <br /> e.g. Value = 8,12,13, then show plots for orders 8,12,13 <br /> If option is used without additional value, all orders are plotted. 
 |lookpar| See parameter of chunk. <br /> e.g. Value = 7:10, then show plots for orders 7,8,9 <br /> e.g. Value = 8,12,13, then show plots for orders 8,12,13 <br /> If option is used without additional value, all orders are plotted. 
