@@ -19,9 +19,9 @@ The option `-ocen` subtract a mean value from each individual orders. This is he
 |:--:| 
 | **Fig. 1:** Output from vpr.py. Left: Final RVs of all observations after subtracting the mean values from each individual order. Right: RVs of all orders for all observations (bottom) together with the RV rms for each order. |
 
-`vpr.py` offers by now two weighting options called by the parameter `-avg`. The default is `-avg wmean` using a weighted mean based on the errors of the RVs of the single orders. This helps suppressing the influence of problematic orders with large errors. The user should be aware that using wmean together with `-ocen` will change the calculated RVs. By using `-avg` mean the RVs from all orders are weighted equally and -ocen will have no influence on the final RVs, but just on the errors.
+`vpr.py` offers by now two weighting options called by the parameter `-avg`. The default is `-avg wmean` using a weighted mean based on the errors of the RVs of the single orders. This helps suppressing the influence of problematic orders with large errors. The user should be aware that using wmean together with `-ocen` will change the calculated RVs. By using `-avg` mean the RVs from all orders are weighted equally and `-ocen` will have no influence on the final RVs, but just on the errors.
 
-For a faster and more intuitive study of the data, the package comes along with a GUI (`GUI_vpr.py`). When starting the GUI, Fig. 2 will appear to the user, showing all options to plot the RV data. After the corresponding file is selected, the user can chose which orders can be combined, if the RV values should be centered and which kind of weighting is wanted. The buttons Plot BJD-RV and Plot o-rv allow an easy switch between plotting options as already introduced in Fig. 1. The <kbd>Save</kbd> button will save the revised RV values in an additional file, by printing BJD, RV and e_RV for all observations.
+For a faster and more intuitive study of the data, the package comes along with a GUI (`GUI_vpr.py`). When starting the GUI, Fig. 2 will appear to the user, showing all options to plot the RV data. After the corresponding file is selected, the user can chose which orders can be combined, if the RV values should be centered and which kind of weighting is wanted. The buttons <kbd>Plot BJD-RV</kbd> and <kbd>Plot o-rv</kbd> allow an easy switch between plotting options as already introduced in Fig. 1. The <kbd>Save</kbd> button will save the revised RV values in an additional file, by printing BJD, RV and e_RV for all observations.
 
 | <img src="https://user-images.githubusercontent.com/77435060/236143450-20ff9670-d6bf-4747-8b7a-bb1d81aead5e.png" width="400"> |
 |:--:| 
@@ -29,7 +29,7 @@ For a faster and more intuitive study of the data, the package comes along with 
 
 # Study output parameter
 
-If the user is beside of the RVs interested in a detailed study of the quality of the reduction, the plots of the modeled parameters can be helpful (Fig. 3). Here the user can chose between all parameters stored in the tmp_par.dat file. These parameters can be plotted vs BJD , the observations number n or the single orders . Depending on the selection, the  observation number n or the single orders are color coded. If the user prefers the console over the GUI, the right plot of Fig. 3 can also be produced via:
+If the user is beside of the RVs interested in a detailed study of the quality of the reduction, the plots of the modeled parameters can be helpful (Fig. 3). Here the user can chose between all parameters stored in the `tmp_par.dat` file. These parameters can be plotted vs BJD, the observations number n or the single orders. Depending on the selection, the  observation number n or the single orders are color coded. If the user prefers the console over the GUI, the right plot of Fig. 3 can also be produced via:
 
 ```
 vpr tmp -plot par -parcolx BJD -parcoly norm2
@@ -41,18 +41,18 @@ Additionally, it it possible to plot the residuals of all observations and order
 vpr -res res -nset [‘seq -s, 0 27‘] -oset [8] -ressep 5000
 ```
 
-with -ressep being the offset between the observations.
+with `-ressep` being the offset between the observations.
 
 Moving the mouse over the parameter names in the GUI shows the help text for the most important parameters
 and options.
 
-Please be aware, that the tmp_rvo.dat as well as the tmp_par.dat will be overwritten with any new
-reduction, if the -tag option is not used. Likewise, the res directory will be cleared and should be stored
+Please be aware, that the `tmp_rvo.dat` as well as the `tmp_par.dat` will be overwritten with any new
+reduction, if the ``-tag option is not used. Likewise, the `res` directory will be cleared and should be stored
 under another name if the user wants to save the residual values of the last reduction run.
 
 | <img src="https://user-images.githubusercontent.com/77435060/236148629-96a00380-de20-4805-abdb-7adc4a98aa6a.png" width="300">  <img src="https://user-images.githubusercontent.com/77435060/236148789-6bbce4b9-2f5a-4146-93f5-f4c505ad3c31.png" width="300"> |
 |:--:| 
-| **Fig. 3:** Output from vpr.py. *Left:* Look of GUI showing parameter plotting options. *Right:* Parameter plot showing the norm0 parameter vs BJD with color plotted spectral orders. |
+| **Fig. 3:** Output from vpr.py. *Left:* Look of GUI showing parameter plotting options. *Right:* Parameter plot showing the `norm0` parameter vs BJD with color plotted spectral orders. 
 
 | <img src="https://user-images.githubusercontent.com/77435060/236149789-dcebb815-27fc-497e-aa30-4d4fa80d18ff.png" width="300"> <img src="https://user-images.githubusercontent.com/77435060/236149808-6df56966-2bf5-44e2-ac90-6cc305ee2d8c.png" width="300"> |
 |:--:| 
